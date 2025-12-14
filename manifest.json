@@ -1,0 +1,23 @@
+{
+  "name": "Adaptador Pro - LSEC AI",
+  "short_name": "Adaptador",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0502",
+  "theme_color": "#140c08",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3075/3075908.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3075/3075908.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
